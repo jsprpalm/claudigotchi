@@ -1,0 +1,12 @@
+# PlatformIO
+firmware/.pio/
+firmware/.vscode/
+
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
+
+# Backups
+*.bak

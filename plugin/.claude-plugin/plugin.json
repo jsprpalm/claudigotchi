@@ -1,0 +1,8 @@
+{
+  "name": "claudigotchi",
+  "description": "Sends Claude Code state to a Claudigotchi ESP32 device over USB serial",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jesper Palm"
+  }
+}
